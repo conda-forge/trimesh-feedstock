@@ -1,6 +1,6 @@
 {% set name = "trimesh" %}
-{% set version = "5.2.3" %}
-{% set sha256 = "62261e77e19a89014be4c1a68069a062a7ecabb07ce6c7526040f52453a2c827" %}
+{% set version = "5.2.4" %}
+{% set sha256 = "8b02945e45eea6021ddd60d29a578c08f5fa1a923056e07e892417e6f2f0acb2" %}
 
 package:
   name: {{ name|lower }}
